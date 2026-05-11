@@ -1,31 +1,26 @@
 {
   "name": "notable",
   "type": "module",
-  "version": "0.0.1",
-  "description": "reMarkable tooling",
+  "version": "0.1.0",
+  "description": "Parse and convert reMarkable .rm files",
   "author": "Robin Berjon <robin@berjon.com>",
   "license": "Apache-2.0",
-  "scripts": {},
-  "bin": {},
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/darobin/notable.git"
+  "main": "lib/index.js",
+  "exports": "./lib/index.js",
+  "bin": {
+    "notable": "./bin/notable.js"
   },
-  "eslintConfig": {
-    "env": {
-      "browser": true,
-      "mocha": true,
-      "es2021": true
-    },
-    "extends": "eslint:recommended",
-    "overrides": [],
-    "parserOptions": {
-      "ecmaVersion": "latest",
-      "sourceType": "module"
-    },
-    "rules": {}
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "commander": "^12.0.0"
   },
   "devDependencies": {
     "eslint": "^8.26.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/darobin/notable.git"
   }
 }
